@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "repmgr-5.5.0.tar.gz",
+      "gost12": "87a484505f2b838ca49a3282380b9f0a10ecd28b954bdd9abf794d51662d5ad4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "repmgr-5.5.0.tar.gz",
+      "remote_url": "https://github.com/EnterpriseDB/repmgr/releases/download/v5.5.0/repmgr-5.5.0.tar.gz",
+      "sha256": "73504f5281e2918151ac906d4ae29479e343b28003270a7eddc282800f1b3f84",
+      "size": 463431,
+      "token": "https://github.com/EnterpriseDB/repmgr/releases/download/v5.5.0/repmgr-5.5.0.tar.gz",
+      "wanted": "repmgr-5.5.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "repmgr16",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.5.0-1",
+    "name": "repmgr16",
+    "release": "1",
+    "version": "5.5.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "repmgr16.spec",
+    "gost12": "7480be42a26b42279aebf793b2c8833787258a565914a74d66be9e6ac00461aa",
+    "preprocessed_sha256": "c6b4a5556a4b182b3709391a82ea251753f3172f9662e1d4c72d4d58ac1919aa",
+    "sha256": "29bb10446fbfe0f83f1b9c1b15d8535b5d9a80fc3f7eb69e101774e05f1f9c33"
+  }
+}

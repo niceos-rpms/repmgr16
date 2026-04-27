@@ -1,0 +1,119 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:enterprisedb:repmgr:*:*:*:*:*:*:*:*",
+      "reason": "github EnterpriseDB/repmgr"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:repmgr16:repmgr16:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "Linux-PAM-devel",
+      "cpio",
+      "cyrus-sasl",
+      "krb5-devel",
+      "libedit-devel",
+      "openldap",
+      "postgresql16-devel"
+    ],
+    "Requires": [
+      "cyrus-sasl",
+      "krb5",
+      "libedit",
+      "openldap",
+      "openssl",
+      "postgresql16",
+      "readline",
+      "zlib"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/repmgr@5.5.0",
+    "purl_rpm": "pkg:rpm/repmgr16@5.5.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "repmgr",
+      "version": "5.5.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0be34f4206c3f08f5dd0c6f92f2b624f5030a2f0d1745a2ee9e3c3030f036627",
+  "metadata_format": 2,
+  "package_dir": "repmgr16",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/repmgr16.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "repmgr-5.5.0.tar.gz",
+        "gost12": "87a484505f2b838ca49a3282380b9f0a10ecd28b954bdd9abf794d51662d5ad4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "repmgr-5.5.0.tar.gz",
+        "remote_url": "https://github.com/EnterpriseDB/repmgr/releases/download/v5.5.0/repmgr-5.5.0.tar.gz",
+        "sha256": "73504f5281e2918151ac906d4ae29479e343b28003270a7eddc282800f1b3f84",
+        "size": 463431,
+        "token": "https://github.com/EnterpriseDB/repmgr/releases/download/v5.5.0/repmgr-5.5.0.tar.gz",
+        "wanted": "repmgr-5.5.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.5.0-1",
+    "gost12": "7480be42a26b42279aebf793b2c8833787258a565914a74d66be9e6ac00461aa",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "repmgr16",
+    "preprocessed_sha256": "c6b4a5556a4b182b3709391a82ea251753f3172f9662e1d4c72d4d58ac1919aa",
+    "release": "1",
+    "sha256": "29bb10446fbfe0f83f1b9c1b15d8535b5d9a80fc3f7eb69e101774e05f1f9c33",
+    "summary": "Utility for managing replication and failover in PostgreSQL clusters",
+    "url": "https://repmgr.org",
+    "version": "5.5.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "EnterpriseDB/repmgr"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "repmgr.org"
+    ]
+  }
+}

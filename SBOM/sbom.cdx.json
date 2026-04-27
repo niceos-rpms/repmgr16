@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://repmgr.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "repmgr16",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "repmgr16"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.5.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "29bb10446fbfe0f83f1b9c1b15d8535b5d9a80fc3f7eb69e101774e05f1f9c33"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0be34f4206c3f08f5dd0c6f92f2b624f5030a2f0d1745a2ee9e3c3030f036627"
+        }
+      ],
+      "purl": "pkg:rpm/repmgr16@5.5.0-1",
+      "type": "library",
+      "version": "5.5.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "73504f5281e2918151ac906d4ae29479e343b28003270a7eddc282800f1b3f84"
+        }
+      ],
+      "name": "repmgr-5.5.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/EnterpriseDB/repmgr/releases/download/v5.5.0/repmgr-5.5.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "repmgr-5.5.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "repmgr",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "repmgr16"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "repmgr16"
+        }
+      ],
+      "purl": "pkg:pypi/repmgr@5.5.0",
+      "type": "library",
+      "version": "5.5.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://repmgr.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "repmgr16",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "repmgr16"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.5.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "29bb10446fbfe0f83f1b9c1b15d8535b5d9a80fc3f7eb69e101774e05f1f9c33"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0be34f4206c3f08f5dd0c6f92f2b624f5030a2f0d1745a2ee9e3c3030f036627"
+        }
+      ],
+      "purl": "pkg:rpm/repmgr16@5.5.0-1",
+      "type": "library",
+      "version": "5.5.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
